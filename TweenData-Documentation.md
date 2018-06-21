@@ -164,7 +164,9 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **BlendableLocalRotateBy**: Tweens a Transform's localRotation BY the given value (as if it was set to relative), in a way that allows other BlendableRotate tweens to work together on the same target, instead than fight each other as multiple Rotate would do. 
 * **BlendableScaleBy**: Tweens a Transform's localScale BY the given value (as if it was set to relative), in a way that allows other BlendableScale tweens to work together on the same target, instead than fight each other as multiple Scale would do.
 # PostProcessVolume
-Commands to tween the PostProcessVolume are separated into multiple TweenDatas, one for each effect (and one for the volume itself). It's worth noticing that all TweenDatas that tween the PostProcessVolume component have a special setting: _Automatic Override_. If enabled, the post-processing effect you want to tween will be automatically activated.
+Commands to tween the PostProcessVolume are separated into multiple TweenDatas, one for each effect (and one for the volume itself). It's worth noticing that:
+1. All TweenDatas that tween the PostProcessVolume component have a special setting: _Automatic Override_. If enabled, the post-processing effect you want to tween will be automatically activated.
+2. All commands that change a numeric value must respect the bounds defined in the Inspector. For example, the Intensity of a Vignette must be a value from 0 to 1. Otherwise, visual "glitches" may appear.
 
 ## Post-processing Volume
 * **Weigth**: Tweens the weigth of the Volume to the given value.
