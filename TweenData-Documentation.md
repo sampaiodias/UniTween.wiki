@@ -98,19 +98,19 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **ShakeAnchorPos**: Shakes the target's anchoredPosition with the given values. 
 * **SizeDelta**: Tweens the target's sizeDelta to the given value. 
 # Rigidbody
-* **Move**
-* **MoveX**
-* **MoveY**
-* **MoveZ**
-* **Jump**
-* **Rotate**
-* **LookAt**
+* **Move**: Moves the target's position to the given value. 
+* **MoveX**: Moves the target's position to the given value, tweening only the X axis (note that in case of rigidbodies, the other axes will still be "locked" by the tween). 
+* **MoveY**: Moves the target's position to the given value, tweening only the Y axis (note that in case of rigidbodies, the other axes will still be "locked" by the tween). 
+* **MoveZ**: Moves the target's position to the given value, tweening only the Z axis (note that in case of rigidbodies, the other axes will still be "locked" by the tween). 
+* **Jump**: Tweens the target's position to the given value, while also applying a jump effect along the Y axis. 
+* **Rotate**: Rotates the target to the given value. 
+* **LookAt**: Rotates the target so that it will look towards the given position. 
 # Rigidbody2D
-* **Move**
-* **MoveX**
-* **MoveY**
-* **Jump**
-* **Rotate**
+* **Move**: Moves the target's position to the given value. 
+* **MoveX**: Moves the target's position to the given value, tweening only the X axis (note that in case of rigidbodies, the other axes will still be "locked" by the tween). 
+* **MoveY**: Moves the target's position to the given value, tweening only the Y axis (note that in case of rigidbodies, the other axes will still be "locked" by the tween). 
+* **Jump**: Tweens the target's position to the given value, while also applying a jump effect along the Y axis. 
+* **Rotate**: Rotates the target to the given value. 
 # ScrollRect
 * **NormalizedPos**
 * **HorizontalNormalizedPos**
