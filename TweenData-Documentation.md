@@ -112,24 +112,24 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **Jump**: Tweens the target's position to the given value, while also applying a jump effect along the Y axis. 
 * **Rotate**: Rotates the target to the given value. 
 # ScrollRect
-* **NormalizedPos**
-* **HorizontalNormalizedPos**
-* **VerticalPos**
+* **NormalizedPos**: Tweens the target's horizontalNormalizedPosition and verticalNormalizedPosition properties to the given value. 
+* **HorizontalNormalizedPos**: Tweens the target's horizontalNormalizedPosition property to the given value. 
+* **VerticalPos**: Tweens the target's verticalNormalizedPosition property to the given value. 
 # Slider
-* **Value**
+* **Value**: Changes the target's value to the given one. 
 # SpriteRenderer
-* **Color**
-* **Fade**
-* **GradientColor**
-* **BlendableColor**
+* **Color**: Changes the target's color to the given one.
+* **Fade**: Fades the target's alpha to the given value.
+* **GradientColor**: Changes the target's color via the given gradient (only uses the colors, not the alphas).
+* **BlendableColor**: Tweens the target's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
 # Text
-* **Color**
-* **Fade**
-* **Text**
-* **BlendableColor**
+* **Color**: Changes the target's color to the given one.
+* **Fade**: Fades the target's alpha to the given value.
+* **Text**: Tweens the target's text to the given value. 
+* **BlendableColor**: Tweens the target's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
 # TrailRenderer
-* **Resize**
-* **Time**
+* **Resize**: Changes the TrailRenderer's startWidth/endWidth to the given ones
+* **Time**: Changes the target's time value to the given one
 # Transform
 * **Move**
 * **MoveX**
