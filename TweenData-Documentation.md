@@ -24,6 +24,8 @@ There are many things you can do with UniTween. In fact, there are dozens of dif
 * [TextMeshPro](#textmeshpro) ([Extension](https://github.com/sampaiodias/UniTween/wiki/Extensions))
 * [TextMeshProUGUI](#textmeshprougui) ([Extension](https://github.com/sampaiodias/UniTween/wiki/Extensions))
 
+_NOTE: The information about the commands below (except from TextMeshPro, TextMeshProUGUI and PostProcessVolume) are from [DOTween's official documentation](http://dotween.demigiant.com/documentation.php). Check it out for more information on their parameters and other technical stuff._
+
 ## AudioMixer
 * SetFloat: Tweens an AudioMixer's exposed float to the given value. 
 Note that you need to manually expose a float in an AudioMixerGroup in order to be able to tween it from an AudioMixer.
