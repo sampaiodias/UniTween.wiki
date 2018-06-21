@@ -131,38 +131,38 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **Resize**: Changes the TrailRenderer's startWidth/endWidth to the given ones
 * **Time**: Changes the target's time value to the given one
 # Transform
-* **Move**
-* **MoveX**
-* **MoveY**
-* **MoveZ**
-* **LocalMove**
-* **LocalMoveX**
-* **LocalMoveY**
-* **LocalMoveZ**
-* **Jump**
-* **LocalJump**
-* **Rotate**
-* **RotateQuaternion**
-* **LocalRotate**
-* **LocalRotateQuaternion**
-* **LookAt**
-* **Scale**
-* **ScaleX**
-* **ScaleY**
-* **ScaleZ**
-* **PunchPosition**
-* **PunchRotation**
-* **PunchScale**
-* **ShakePosition**
-* **ShakeRotation**
-* **ShakeScale**
-* **Path**
-* **LocalPath**
-* **BlendableMoveBy**
-* **BlendableLocalMoveBy**
-* **BlendableRotateBy**
-* **BlendableLocalRotateBy**
-* **BlendableScaleBy**
+* **Move**: Moves the target's position to the given value. 
+* **MoveX**: Moves the target's position to the given value, tweening only the X axis. 
+* **MoveY**: Moves the target's position to the given value, tweening only the Y axis. 
+* **MoveZ**: Moves the target's position to the given value, tweening only the Z axis. 
+* **LocalMove**: Moves the target's localPosition to the given value. 
+* **LocalMoveX**: Moves the target's localPosition to the given value, tweening only the X axis. 
+* **LocalMoveY**: Moves the target's localPosition to the given value, tweening only the Y axis. 
+* **LocalMoveZ**: Moves the target's localPosition to the given value, tweening only the Z axis. 
+* **Jump**: Tweens the target's position to the given value, while also applying a jump effect along the Y axis. 
+* **LocalJump**: Tweens the target's localPosition to the given value, while also applying a jump effect along the Y axis. 
+* **Rotate**: Rotates the target to the given value. 
+* **RotateQuaternion**: Rotates the target to the given value using pure Quaternions.
+* **LocalRotate**: Rotates the target's localRotation to the given value. 
+* **LocalRotateQuaternion**: Rotates the target's localRotation to the given value using pure Quaternions. 
+* **LookAt**: Rotates the target so that it will look towards the given position. 
+* **Scale**: Scales the target's localScale to the given value. 
+* **ScaleX**: Scales the target's localScale to the given value while tweening only the X axis.
+* **ScaleY**: Scales the target's localScale to the given value while tweening only the Y axis.
+* **ScaleZ**: Scales the target's localScale to the given value while tweening only the Z axis.
+* **PunchPosition**: Punches a Transform's localPosition towards the given direction and then back to the starting one as if it was connected to the starting position via an elastic. 
+* **PunchRotation**: Punches a Transform's localRotation towards the given size and then back to the starting one as if it was connected to the starting rotation via an elastic. 
+* **PunchScale**: Punches a Transform's localScale towards the given size and then back to the starting one as if it was connected to the starting size via an elastic. 
+* **ShakePosition**: Shakes a Transform's localPosition with the given values. 
+* **ShakeRotation**: Shakes a Transform's localRotation with the given values. 
+* **ShakeScale**: Shakes a Transform's localScale with the given values. 
+* **Path**: Tweens a Transform's position through the given path waypoints, using the chosen path algorithm. 
+* **LocalPath**: Tweens a Transform's localPosition through the given path waypoints, using the chosen path algorithm. 
+* **BlendableMoveBy**: Tweens a Transform's position BY the given value (as if it was set to relative), in a way that allows other BlendableMove tweens to work together on the same target, instead than fight each other as multiple Move would do. 
+* **BlendableLocalMoveBy**: Tweens a Transform's localPosition BY the given value (as if it was set to relative), in a way that allows other BlendableMove tweens to work together on the same target, instead than fight each other as multiple Move would do. 
+* **BlendableRotateBy**: Tweens a Transform's rotation BY the given value (as if it was set to relative), in a way that allows other BlendableRotate tweens to work together on the same target, instead than fight each other as multiple Rotate would do. 
+* **BlendableLocalRotateBy**: Tweens a Transform's localRotation BY the given value (as if it was set to relative), in a way that allows other BlendableRotate tweens to work together on the same target, instead than fight each other as multiple Rotate would do. 
+* **BlendableScaleBy**: Tweens a Transform's localScale BY the given value (as if it was set to relative), in a way that allows other BlendableScale tweens to work together on the same target, instead than fight each other as multiple Scale would do.
 # PostProcessVolume
 ## Post-processing Volume
 * **Weigth**: ...
