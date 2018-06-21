@@ -33,70 +33,70 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **Fade**: Tweens an AudioSource's volume to the given value.
 * **Pitch**: Tweens an AudioSource's pitch to the given value.
 # Camera
-* **Aspect**: 
-* **Color**: 
-* **FarClipPlane**: 
-* **FieldOfView**: 
-* **NearClipPlane**: 
-* **OrthoSize**: 
-* **PixelRect**: 
-* **Rect**: 
-* **ShakePosition**: 
-* **ShakeRotation**: 
+* **Aspect**: Tweens a Camera's aspect.
+* **Color**: Tweens a Camera's backgroundColor.
+* **FarClipPlane**: Tweens a Camera's farClipPlane.
+* **FieldOfView**: Tweens a Camera's fieldOfView.
+* **NearClipPlane**: Tweens a Camera's nearClipPlane.
+* **OrthoSize**: Tweens a Camera's orthographicSize.
+* **PixelRect**: Tweens a Camera's pixelRect.
+* **Rect**: Tweens a Camera's rect.
+* **ShakePosition**: Shakes a Camera's localPosition along its relative X Y axes with the given values. 
+* **ShakeRotation**: Shakes a Camera's localRotation. 
 # CanvasGroup
-* **Fade**
+* **Fade**: Fades the target's alpha to the given value.
 # Graphic
-* **Color**
-* **Fade**
-* **BlendableColor**
+* **Color**: Changes the target's color to the given one.
+* **Fade**: Fades the target's alpha to the given value.
+* **BlendableColor**: Tweens the target's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
 # Image
-* **Color**
-* **Fade**
-* **FillAmount**
-* **GradientColor**
-* **BlendableColor**
+* **Color**: Changes the target's color to the given one.
+* **Fade**: Fades the target's alpha to the given value.
+* **FillAmount**: Changes target's fillAmount to the given value (0 to 1).
+* **GradientColor**: Changes the target's color via the given gradient (only uses the colors, not the alphas)
+* **BlendableColor**: Tweens the target's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
 # LayoutElement
-* **FlexibleSize**
-* **MinSize**
-* **PreferredSize**
+* **FlexibleSize**: Changes the layoutElement's flexibleWidth/Height to the given one 
+* **MinSize**: Changes the layoutElement's minWidth/Height to the given one 
+* **PreferredSize**: Changes the layoutElement's preferredWidth/Height to the given one 
 # Light
 * **Color**: Changes the light's color to the given one
 * **Intensity**: Changes the light's intensity to the given one
 * **ShadowStrength**: Changes the light's shadowStrength to the given one
 * **BlendableColor**: Tweens the target's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
 # LineRenderer
-* **Color**
+* **Color**: Changes the target's color to the given one. Note that this tween requires to also insert the start colors for the tween, since LineRenderers have no way to get them.
 # MeshRenderer
-* **Color**
-* **ColorProperty**
-* **Fade**
-* **FadeProperty**
-* **Float**
-* **GradientColor**
-* **GradientColorProperty**
-* **Offset**
-* **OffsetProperty**
-* **Tiling**
-* **TilingProperty**
-* **Vector**
-* **BlendableColor**
-* **BlendableColorProperty**
+* **Color**: Changes the target's color to the given one.
+* **ColorProperty**: Changes the target's named color property (shader property) to the given one. 
+* **Fade**: Fades the target's alpha to the given value (works only with materials that support alpha).
+* **FadeProperty**: Fades the target's named alpha property (shader property) to the given one. 
+* **Float**: Changes the target's named float property (shader property) to the given one. 
+* **GradientColor**: Changes the target's color via the given gradient (only uses the colors, not the alphas).
+* **GradientColorProperty**: Changes the target's named color property (shader property) via the given gradient (only uses the colors, not the alphas).
+* **Offset**: Changes the target's textureOffset to the given one.
+* **OffsetProperty**: Changes the target's named textureOffset property (shader property) to the given one. 
+* **Tiling**: Changes the target's textureScale to the given one.
+* **TilingProperty**: Changes the target's named textureScale property (shader property) to the given one. 
+* **Vector**: Changes the target's named Vector property (shader property) to the given one.
+* **BlendableColor**: Tweens a Material's color to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do.
+* **BlendableColorProperty**: Tweens a Material's named color property (shader property) to the given value, in a way that allows other BlendableColor tweens to work together on the same target, instead than fight each other as multiple Color would do. 
 # Outline
-* **Color**
-* **Fade**
+* **Color**: Changes the outline's color to the given one
+* **Fade**: Fades the outline's alpha to the given value.
 # RectTransform
-* **AnchorMax**
-* **AnchorMin**
-* **AnchorPos**
-* **AnchorPosY**
-* **AnchorPosX**
-* **JumpAnchorPos**
-* **Pivot**
-* **PivotX**
-* **PivotY**
-* **PunchAnchorPos**
-* **ShakeAnchorPos**
-* **SizeDelta**
+* **AnchorMax**: Tweens the target's anchorMax property to the given value.
+* **AnchorMin**: Tweens the target's anchorMin property to the given value. 
+* **AnchorPos**: Tweens the target's anchoredPosition to the given value. 
+* **AnchorPosY**: Tweens the target's anchoredPosition to the given value, tweening only the chosen axis. 
+* **AnchorPosX**: Tweens the target's anchoredPosition3D to the given value. 
+* **JumpAnchorPos**: Tweens the target's anchoredPosition to the given value, while also applying a jump effect along the Y axis. 
+* **Pivot**: Tweens the target's pivot to the given value.
+* **PivotX**: Tweens the target's pivot to the given value, tweening only the X axis.
+* **PivotY**: Tweens the target's pivot to the given value, tweening only the Y axis.
+* **PunchAnchorPos**: Punches the target's anchoredPosition with the given values. 
+* **ShakeAnchorPos**: Shakes the target's anchoredPosition with the given values. 
+* **SizeDelta**: Tweens the target's sizeDelta to the given value. 
 # Rigidbody
 * **Move**
 * **MoveX**
