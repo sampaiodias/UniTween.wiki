@@ -1,3 +1,8 @@
+### Version 0.5.0
+* UniTween now uses Semantic Versioning! For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
+* Added new methods to UniTween Sequence: PlayAll, PlayBackwardsAll, ResumeAll, PauseAll, RewindAll, KillAll, PlayDelayed, PlayDelayed, PlayBackwardsDelayed, ResumeDelayed, PauseDelayed, RewindDelayed, RewindDelayed, KillDelayed.
+* The TweenData for RectTransform is now properly categorized as a Canvas TweenData.
+
 ### Version 0.4.0
 * Added support for Post-Processing Stack v2! All Unity effects included in the Stack are available to tween!
 * Sequence Explorer now lists all objects with a UniTween Sequence, including inactive GameObjects.
