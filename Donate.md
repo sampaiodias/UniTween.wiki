@@ -1,3 +1,3 @@
-#Donate with PayPal
+# Donate with PayPal
 
-#Donate with Bitcoin
+# Donate with Bitcoin
