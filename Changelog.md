@@ -2,6 +2,7 @@
 * UniTween now uses Semantic Versioning! For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
 * Added new TweenData for Particle System (Experimental, but stable and complete enough to be used already).
 * Added new methods to UniTween Sequence: PlayAll, PlayBackwardsAll, ResumeAll, PauseAll, RewindAll, KillAll, PlayDelayed, PlayDelayed, PlayBackwardsDelayed, ResumeDelayed, PauseDelayed, RewindDelayed, RewindDelayed, KillDelayed.
+* Added HDR color pickers for Bloom and ColorGrading.
 * The TweenData for RectTransform is now properly categorized as a Canvas TweenData.
 
 ### Version 0.4.0
