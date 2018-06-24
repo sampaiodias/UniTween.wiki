@@ -86,7 +86,9 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 * **Color**: Changes the outline's color to the given one
 * **Fade**: Fades the outline's alpha to the given value.
 # ParticleSystem
-This TweenData is currently in an Experimental stage. Features might be missing and there could be changes on the future, but it's stable enough to be used already.
+_NOTE: This TweenData is currently in an Experimental stage. Features might be missing and there could be changes on the future, but it's stable enough to be used already._
+
+The commands of the ParticleSystem TweenData have different modes for each kind of data you are trying to modify (a constant value, a curve, two values, etc.). You can change any of these values, but tweening them is currently not available to all of them (an info box will appear when tweening is not available for the selected mode).
 
 * **StartLifetime**
 * **StartSpeed**
