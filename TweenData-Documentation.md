@@ -11,6 +11,7 @@ There are many things you can do with UniTween. In fact, there are dozens of dif
 * [LineRenderer](#linerenderer)
 * [MeshRenderer](#meshrenderer)
 * [Outline](#outline)
+* [ParticleSystem](#particlesystem)
 * [RectTransform](#recttransform)
 * [Rigidbody](#rigidbody)
 * [Rigidbody2D](#rigidbody2d)
@@ -84,6 +85,23 @@ Note that you need to manually expose a float in an AudioMixerGroup in order to 
 # Outline
 * **Color**: Changes the outline's color to the given one
 * **Fade**: Fades the outline's alpha to the given value.
+# ParticleSystem
+This TweenData is currently in an Experimental stage. Features might be missing and there could be changes on the future, but it's stable enough to be used already.
+
+* **StartLifetime**
+* **StartSpeed**
+* **StartSize**
+* **StartSizeX**
+* **StartSizeY**
+* **StartSizeZ**
+* **StartRotation**
+* **StartRotationX**
+* **StartRotationY**
+* **StartRotationZ**
+* **StartColor**
+* **GravityModifier**
+* **RateOverTime**
+* **RateOverDistance**
 # RectTransform
 * **AnchorMax**: Tweens the target's anchorMax property to the given value.
 * **AnchorMin**: Tweens the target's anchorMin property to the given value. 
