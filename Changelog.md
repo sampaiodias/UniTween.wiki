@@ -1,4 +1,4 @@
-### Version 0.5.0 (Work in Progress)
+### Version 0.5.0
 * UniTween now uses Semantic Versioning! For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
 * Added new TweenData for Particle System (Experimental, but stable and complete enough to be used already).
 * Added new methods to UniTween Sequence: PlayAll, PlayBackwardsAll, ResumeAll, PauseAll, RewindAll, KillAll, PlayDelayed, PlayDelayed, PlayBackwardsDelayed, ResumeDelayed, PauseDelayed, RewindDelayed, RewindDelayed, KillDelayed.
