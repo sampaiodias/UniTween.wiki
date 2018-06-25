@@ -1,4 +1,4 @@
-Using UniTween is quite simple once you understand the basics. Creating animations (or _tweens_) with UniTween ordering "instructions" inside a component (or MonoBehaviour) called UniTween Sequence. These instructions are:
+Using UniTween is quite simple once you understand the basics. Creating animations (or _tweens_) with UniTween is about ordering "instructions" inside a component (or MonoBehaviour) called UniTween Sequence. These instructions are:
 
 * **Operation**: Should this be executed after the last operation (Append) or at the same time (Join)?
 * **TweenData**: The kind of animation/tween you want to make and how it will be presented (values like duration, easing, etc.)
