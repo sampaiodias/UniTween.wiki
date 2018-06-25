@@ -90,20 +90,20 @@ _NOTE: This TweenData is currently in an Experimental stage. Features might be m
 
 The commands of the ParticleSystem TweenData have different modes for each kind of data you are trying to modify (a constant value, a curve, two values, etc.). You can change any of these values, but tweening them is currently not available to all of them (an info box will appear when tweening is not available for the selected mode).
 
-* **StartLifetime**
-* **StartSpeed**
-* **StartSize**
-* **StartSizeX**
-* **StartSizeY**
-* **StartSizeZ**
-* **StartRotation**
-* **StartRotationX**
-* **StartRotationY**
-* **StartRotationZ**
-* **StartColor**
-* **GravityModifier**
-* **RateOverTime**
-* **RateOverDistance**
+* **StartLifetime**: Tweens the Start Lifetime of the ParticleSystem to the given value.
+* **StartSpeed**: Tweens the Start Speed of the ParticleSystem to the given value.
+* **StartSize**: Disables Start Size 3D and changes the Start Size of the ParticleSystem to the given value.
+* **StartSizeX**: Enables Start Size 3D and changes the Start Size of the ParticleSystem to the given value, tweening only the X axis.
+* **StartSizeY**: Enables Start Size 3D and changes the Start Size of the ParticleSystem to the given value, tweening only the Y axis.
+* **StartSizeZ**: Enables Start Size 3D and changes the Start Size of the ParticleSystem to the given value, tweening only the Z axis.
+* **StartRotation**: Disables Start Rotation 3D and changes the Start Rotation of the ParticleSystem to the given value.
+* **StartRotationX**: Enables Start Rotation 3D and changes the Start Rotation of the ParticleSystem to the given value, tweening only the X axis.
+* **StartRotationY**: Enables Start Rotation 3D and changes the Start Rotation of the ParticleSystem to the given value, tweening only the Y axis.
+* **StartRotationZ**: Enables Start Rotation 3D and changes the Start Rotation of the ParticleSystem to the given value, tweening only the Z axis.
+* **StartColor**: Tweens the Start Color value of the ParticleSystem to the given value.
+* **GravityModifier**: Tweens the Gravity Modifier of the ParticleSystem to the given value.
+* **RateOverTime**: Tweens the Rate Over Time of the ParticleSystem to the given value.
+* **RateOverDistance**: Tweens the Rate Over Distance of the ParticleSystem to the given value.
 # RectTransform
 * **AnchorMax**: Tweens the target's anchorMax property to the given value.
 * **AnchorMin**: Tweens the target's anchorMin property to the given value. 
