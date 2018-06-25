@@ -19,4 +19,4 @@ Having that in mind, let's have some fun! To create your first tween using UniTw
 
 Check the [Examples folder](https://github.com/sampaiodias/UniTween/tree/master/Examples) to find more information about how to use UniTween.
 
-For more information about specific tweens and how to use them, [please refer to DOTween's official documentation](http://dotween.demigiant.com/documentation.php).
+For more information about specific tweens and how to use them, [check the TweenData Documentation](https://github.com/sampaiodias/UniTween/wiki/TweenData-Documentation).
