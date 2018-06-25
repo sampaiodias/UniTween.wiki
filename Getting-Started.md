@@ -9,7 +9,7 @@ Having that in mind, let's have some fun! To create your first tween using UniTw
 1. Right-click a folder in your project and create a TweenData with the type that corresponds to the component you want to tween.
 2. Edit the TweenData file to change what will happen to the component.
 3. Add a UniTween Sequence component to a GameObject.
-4. Click on the '+' button to create a new element inside the Sequence and then select the operation you want (For this example, try the Append command).
+4. Click on the '+' button to create a new element inside the Sequence and then select the operation you want (For this example, try the Append operation).
 5. Drag the TweenData you want to use into the Sequence's element.
 6. Drag the component/GameObject you want to manipulate aswell.
 7. Go back to step 4 if you want to add more tweens to this Sequence.
