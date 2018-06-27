@@ -11,10 +11,10 @@ Having that in mind, let's have some fun! To create your first tween using UniTw
 3. Add a UniTween Sequence component to a GameObject.
 4. Click on the '+' button to create a new element inside the Sequence and then select the operation you want (For this example, try the Append operation).
 5. Drag the TweenData you want to use into the Sequence's element.
-6. Drag the component/GameObject you want to manipulate aswell.
+6. Drag the component/GameObject you want to manipulate as well.
 7. Go back to step 4 if you want to add more tweens to this Sequence.
 8. To play the Sequence, change the settings of the UniTween Sequence to play it on Start or Enable. You can also call it using the Play() or Play(string id) methods via Script.
-9. OPTIONAL: You can set the other options such as loops and time scale on the UniTween Sequence settings.
+9. OPTIONAL: You can set the other options such as loops and timescale on the UniTween Sequence settings.
 10. OPTIONAL: You can also manage all Sequences in your scene using the Sequence Explorer (Tools/UniTween/Sequence Explorer)
 
 Check the [Examples folder](https://github.com/sampaiodias/UniTween/tree/master/Examples) to find more information about how to use UniTween.
