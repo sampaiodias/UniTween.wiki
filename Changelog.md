@@ -9,9 +9,9 @@
 * Added support for Post-Processing Stack v2! All Unity effects included in the Stack are available to tween!
 * Sequence Explorer now lists all objects with a UniTween Sequence, including inactive GameObjects.
 * The "Select GameObject" button of Sequence Explorer now pings the GameObject on the Hierarchy window.
-* Newly created TweenDatas now have a 1 second duration by default.
+* Newly created TweenDatas now have a 1-second duration by default.
 * Newly created TweenDatas now have an InOut AnimationCurve by default (Custom Ease is still marked as false by default).
-* The TweenData folder is now divided in subfolders (separated by Extension).
+* The TweenData folder is now divided into subfolders (separated by Extension).
 * Fixed component Type not changing properly when a new TweenData gets added into a UniTween Sequence element.
 
 ### Version 0.3.0
@@ -29,7 +29,7 @@
 * Fixed instability of Play and PlayBackwards when trying to play callbacks (UnityEvent)
 
 ### Version 0.2.0
-* Added complete support for PlayBackwards, Rewind and Resume
+* Added complete support for PlayBackwards, Rewind, and Resume
 * Improved GUI for UniTween Sequence
 * Improved documentation for the public methods of UniTween Sequence
 * The GetTween(UniTween uniTween) method of UniTween Sequence is now private.
