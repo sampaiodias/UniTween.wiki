@@ -15,3 +15,7 @@ To adapt into this change, all previous version numbers have been slightly adjus
 * 1.0.2   -> 0.2.0
 * 1.0.1   -> 0.1.0
 * 1.0.0   -> 0.0.1
+
+**Note: As UniTween is currently not yet in 1.0.0, this Semantic Versioning rule is very important (if a compatibility issue arises, this will be documented into the Changelog, read it before upgrading your version):**
+
+_* **Major version zero (0.y.z) is for initial development. Anything may change at any time. The public API should not be considered stable.**_
