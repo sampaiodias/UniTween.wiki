@@ -3,6 +3,7 @@
 * You can now tween multiple components on the same element of an UniTween Sequence.
 * UniTween scripts are now organized into namespaces!
 * Added a public GetTween method for all TweenDatas, allowing programmers to get the Tween directly from the TweenData file (useful for some really specific cases).
+* Release packages now imports UniTween inside the _Assets/Plugins_ directory instead of _Assets_. This change is merely to follow how most Unity plugins are organized.
 
 # Version 0.5.0
 * UniTween now uses Semantic Versioning! For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
