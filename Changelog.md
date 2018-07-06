@@ -1,4 +1,4 @@
-# Version 0.6.0 (W.I.P.)
+# Version 0.6.0
 * **This version brings significant changes to the internal structure of UniTween. As a result, upgrading from an older version to version 0.6.0 is NOT POSSIBLE! Only use this version for new projects! This version's API is most likely going to be defined as the 1.0.0 official API, so hopefully no more changes that break compatibility will be added for a very long time.**
 * You can now tween multiple components on the same element of an UniTween Sequence.
 * Right-clicking a GameObject in the Hierarchy now shows an option to create an UniTween Sequence! It will automatically create an empty GameObject (with the UniTween Sequence component) as a child of the selected GameObject.
