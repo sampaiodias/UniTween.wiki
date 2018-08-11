@@ -1,6 +1,6 @@
 # Version 1.0.0
 * UniTween finally reached a stage where the public API is now defined as stable! Changes that break compatibility will now only be made on version 2.0.0. For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
-* UniTween now requires Odin version 2.0. If you're using Odin 1.0.6.x, update it to the latest version (if possible) or use UniTween 0.6.1 instead. (Note: this change was also made thinking on new possibilities the new version of Odin can bring to UniTween in the future).
+* UniTween now requires Odin version 2.0. If you're using Odin 1.0.6.x, update it to the latest version (if possible) or use UniTween 0.6.1 instead. (_Note: this change was also made thinking on new possibilities the new version of Odin can bring to UniTween in the future_).
 * Added new methods to UniTween Sequence to interact with it via ID (play, pause, play backwards, resume, rewind, kill). Both static and non-static versions are available.
 * Updated Sequence Explorer code to match the new Odin 2.0.0 API.
 
