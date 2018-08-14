@@ -1,3 +1,7 @@
+# Version 1.1.0
+* Added a new window: Runtime Helper! This new tool provides some really cool features that are not easily possible with the Sequence Explorer's UI. Both have their advantages, so keep them close to you.
+![RuntimeHelper](https://i.imgur.com/xcFfZZA.png)
+
 # Version 1.0.0
 * UniTween finally reached a stage where the public API is now defined as stable! Changes that break compatibility will now only be made on version 2.0.0. For more information, [click here](https://github.com/sampaiodias/UniTween/wiki/Semantic-Versioning-and-Old-Versions).
 * UniTween now requires Odin version 2.0. If you're using Odin 1.0.6.x, update it to the latest version (if possible) or use UniTween 0.6.1 instead. (_Note: this change was also made thinking on new possibilities the new version of Odin can bring to UniTween in the future_).
