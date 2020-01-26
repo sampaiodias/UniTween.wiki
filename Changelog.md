@@ -1,3 +1,8 @@
+Version 1.1.1
+* Project updated for Unity 2018.4. Support for 2019.3+ is coming later.
+* Fixed the Help URL for UniTween Sequence
+* Improved documentation for UniTweenObject class
+
 # Version 1.1.0
 * Added a new window: Runtime Helper! This new tool provides some really cool features that are not easily possible with the Sequence Explorer's UI. Both have their advantages, so keep them close to you.
 ![RuntimeHelper](https://i.imgur.com/xcFfZZA.png)
