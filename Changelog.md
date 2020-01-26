@@ -1,4 +1,4 @@
-Version 1.1.1
+# Version 1.1.1
 * Project updated for Unity 2018.4. Support for 2019.3+ is coming later.
 * Fixed the Help URL for UniTween Sequence
 * Improved documentation for UniTweenObject class
